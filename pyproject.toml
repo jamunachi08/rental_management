@@ -1,5 +1,7 @@
 [project]
 name = "rental_management"
+description = "Machinery and manpower rental management"
+readme = "README.md"
 dynamic = ["version"]
 requires-python = ">=3.10"
 [build-system]
