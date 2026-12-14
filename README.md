@@ -1,4 +1,4 @@
-# Rental Management (ERPNext v15)
+# Rental Management (ERPNext v15 and v16)
 
 Install on a test site first:
 
