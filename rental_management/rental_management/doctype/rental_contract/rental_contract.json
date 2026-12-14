@@ -1,0 +1,91 @@
+{
+ "doctype": "DocType",
+ "name": "Rental Contract",
+ "module": "Rental Management",
+ "engine": "InnoDB",
+ "istable": 0,
+ "is_submittable": 1,
+ "fields": [
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "in_list_view": 1,
+   "reqd": 1,
+   "options": "Customer"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "in_list_view": 1,
+   "reqd": 1,
+   "options": "Company"
+  },
+  {
+   "fieldname": "site_address",
+   "fieldtype": "Small Text",
+   "label": "Site Address",
+   "in_list_view": 0
+  },
+  {
+   "fieldname": "lines",
+   "fieldtype": "Table",
+   "label": "Lines",
+   "in_list_view": 1,
+   "reqd": 1,
+   "options": "Rental Contract Line"
+  },
+  {
+   "fieldname": "total",
+   "fieldtype": "Currency",
+   "label": "Total",
+   "in_list_view": 0,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "options": "Rental Contract",
+   "label": "Amended From",
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "field_order": [
+  "customer",
+  "company",
+  "site_address",
+  "lines",
+  "total",
+  "amended_from"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  },
+  {
+   "role": "Rental Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1
+  }
+ ],
+ "creation": "2026-12-13 00:00:00",
+ "modified": "2026-12-13 00:00:00",
+ "autoname": "format:RC-{#####}"
+}

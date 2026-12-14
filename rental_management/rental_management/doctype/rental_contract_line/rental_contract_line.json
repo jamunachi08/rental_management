@@ -1,0 +1,90 @@
+{
+ "doctype": "DocType",
+ "name": "Rental Contract Line",
+ "module": "Rental Management",
+ "engine": "InnoDB",
+ "istable": 1,
+ "is_submittable": 0,
+ "fields": [
+  {
+   "fieldname": "resource",
+   "fieldtype": "Link",
+   "label": "Resource",
+   "in_list_view": 1,
+   "reqd": 1,
+   "options": "Rental Resource"
+  },
+  {
+   "fieldname": "from_datetime",
+   "fieldtype": "Datetime",
+   "label": "From Datetime",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "to_datetime",
+   "fieldtype": "Datetime",
+   "label": "To Datetime",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "rate_basis",
+   "fieldtype": "Select",
+   "label": "Rate Basis",
+   "in_list_view": 1,
+   "reqd": 1,
+   "options": "Hourly\nDaily\nWeekly\nMonthly"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "label": "Rate",
+   "in_list_view": 0
+  },
+  {
+   "fieldname": "overtime_rate",
+   "fieldtype": "Currency",
+   "label": "Overtime Rate",
+   "in_list_view": 0
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Float",
+   "label": "Qty",
+   "in_list_view": 0,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount",
+   "in_list_view": 0,
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Data",
+   "label": "Sales Invoice",
+   "in_list_view": 0,
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "field_order": [
+  "resource",
+  "from_datetime",
+  "to_datetime",
+  "rate_basis",
+  "rate",
+  "overtime_rate",
+  "qty",
+  "amount",
+  "sales_invoice"
+ ],
+ "permissions": [],
+ "creation": "2026-12-13 00:00:00",
+ "modified": "2026-12-13 00:00:00"
+}

@@ -1,0 +1,124 @@
+{
+ "doctype": "DocType",
+ "name": "Rental Resource",
+ "module": "Rental Management",
+ "engine": "InnoDB",
+ "istable": 0,
+ "is_submittable": 0,
+ "fields": [
+  {
+   "fieldname": "resource_name",
+   "fieldtype": "Data",
+   "label": "Resource Name",
+   "in_list_view": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "resource_type",
+   "fieldtype": "Select",
+   "label": "Resource Type",
+   "in_list_view": 1,
+   "reqd": 1,
+   "options": "Machine\nManpower"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "in_list_view": 0,
+   "options": "Active\nUnder Repair\nInactive"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "label": "Item",
+   "in_list_view": 1,
+   "reqd": 1,
+   "options": "Item"
+  },
+  {
+   "fieldname": "serial_no",
+   "fieldtype": "Link",
+   "label": "Serial No",
+   "in_list_view": 0,
+   "options": "Serial No"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "in_list_view": 0,
+   "options": "Employee"
+  },
+  {
+   "fieldname": "hourly_rate",
+   "fieldtype": "Currency",
+   "label": "Hourly Rate",
+   "in_list_view": 0
+  },
+  {
+   "fieldname": "daily_rate",
+   "fieldtype": "Currency",
+   "label": "Daily Rate",
+   "in_list_view": 0
+  },
+  {
+   "fieldname": "weekly_rate",
+   "fieldtype": "Currency",
+   "label": "Weekly Rate",
+   "in_list_view": 0
+  },
+  {
+   "fieldname": "monthly_rate",
+   "fieldtype": "Currency",
+   "label": "Monthly Rate",
+   "in_list_view": 0
+  },
+  {
+   "fieldname": "overtime_rate",
+   "fieldtype": "Currency",
+   "label": "Overtime Rate",
+   "in_list_view": 0
+  }
+ ],
+ "field_order": [
+  "resource_name",
+  "resource_type",
+  "status",
+  "item",
+  "serial_no",
+  "employee",
+  "hourly_rate",
+  "daily_rate",
+  "weekly_rate",
+  "monthly_rate",
+  "overtime_rate"
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0
+  },
+  {
+   "role": "Rental Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "report": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0
+  }
+ ],
+ "creation": "2026-12-13 00:00:00",
+ "modified": "2026-12-13 00:00:00",
+ "autoname": "field:resource_name"
+}
